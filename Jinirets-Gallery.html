@@ -1504,7 +1504,7 @@ if (typeof module !== 'undefined') module.exports = { IDIOMS, DICT, parseEn, glo
     saveStore();
 
     $('end-eyebrow').textContent = MODE_NAME[S.mode];
-    $('end-title').textContent = finished ? 'Коллекция собрана!' : 'Узелок развязался';
+    $('end-title').textContent = finished ? 'Коллекция собрана!' : 'Коллекция ещё не полная!';
     $('end-stars').hidden = false;
     $('end-stars').textContent = stars(n);
     $('end-stars').setAttribute('aria-label', 'Звёзд: ' + n + ' из 3');
